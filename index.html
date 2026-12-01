@@ -281,6 +281,42 @@ blockquote{margin-top:16px;border-left:3px solid var(--gold);padding:10px 16px;b
 @media (max-width:1100px){.flinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.flinks,.flinks.two{grid-template-columns:minmax(0,1fr)}}
 
+/* newsletter: winter / Christmas theme (swap the section class per month: .fall, .winter) */
+#newsletter.winter{position:relative;overflow:hidden;
+  --ice:#cfe3f5;--frost:#8fb4d6;--holly:#2f8f57;--berry:#c8322a;
+  background:
+    radial-gradient(ellipse at 15% 0%,rgba(143,180,214,.16),transparent 55%),
+    radial-gradient(ellipse at 90% 100%,rgba(179,38,30,.18),transparent 55%),
+    linear-gradient(180deg,#0f1217,#0c0e12 60%,#0f1115);
+  border-top:1px solid #253040}
+#newsletter.winter .wrap{position:relative;z-index:1}
+.winter .eyebrow{color:var(--frost)}
+.winter h2{color:#fff}
+.winter .sec-head p{color:#aeb9c6}
+.winter .nl{background:linear-gradient(180deg,rgba(26,31,40,.94),rgba(19,22,28,.94));border-color:#2c3646;border-top:3px solid var(--berry);box-shadow:0 10px 40px rgba(0,0,0,.45)}
+.winter .nl-ev{border-top:1px dashed #2c3646}
+.winter .nl-date{color:var(--gold2)}
+.winter .nl-date small{color:#8d99a8}
+.winter .nl-meta{color:var(--ice)}
+.winter .st.soon{border-color:var(--gold);color:var(--gold2)}
+.winter .st.live{background:linear-gradient(180deg,#d33a2c,#9e2219);border-color:#e05a4a}
+.winter .card{background:linear-gradient(180deg,rgba(26,31,40,.94),rgba(19,22,28,.94));border-color:#2c3646}
+.winter .info li{border-bottom-color:#252d3a}
+.winter .info li::before{content:"❄";font-size:.8rem;top:7px;color:var(--ice)}
+.winter .nl-close{border-color:#33405a;background:radial-gradient(ellipse at 50% 130%,rgba(207,227,245,.18),transparent 65%),linear-gradient(180deg,#141820,#0f1217)}
+.winter .nl-close h3{color:var(--gold2)}
+.winter .flyer img{border-color:#2c3646}
+.winter .nl-text summary{color:var(--ice)}
+.xmas-lights{position:absolute;left:0;right:0;top:0;height:46px;z-index:1;pointer-events:none;display:flex;justify-content:space-around;padding:0 2%}
+.xmas-lights::before{content:"";position:absolute;left:0;right:0;top:0;height:22px;border-bottom:2px solid #2a3140;border-radius:0 0 50% 50%/0 0 100% 100%}
+.xmas-lights i{position:relative;top:16px;width:12px;height:18px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--c);box-shadow:0 0 12px 2px var(--c);animation:twinkle 2.4s ease-in-out infinite;animation-delay:var(--d)}
+.xmas-lights i::before{content:"";position:absolute;top:-5px;left:3px;width:6px;height:6px;background:#3a4250;border-radius:2px}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.35;box-shadow:0 0 4px 0 var(--c)}}
+.snow{position:absolute;inset:0;pointer-events:none;z-index:0}
+.snow i{position:absolute;top:-10px;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:var(--o);animation:snow-fall var(--t) linear var(--d) infinite}
+@keyframes snow-fall{0%{transform:translate(0,0)}25%{transform:translate(14px,30vh)}50%{transform:translate(-10px,65vh)}75%{transform:translate(12px,100vh)}100%{transform:translate(0,140vh)}}
+@media (prefers-reduced-motion:reduce){.snow i{animation:none;top:var(--y)}.xmas-lights i{animation:none}}
+
 /* leadership */
 .role{border-left:3px solid var(--gold);padding-left:14px}
 .values{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
@@ -471,48 +507,48 @@ footer .m{font-family:Cinzel,serif;color:var(--gold);font-size:1rem}
   </div>
 </section>
 
-<section id="newsletter" class="fall">
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="leaf" viewBox="0 0 64 64"><path d="M32 2 36 13 42 9 41 21 47 17 50 22 60 20 55 30 62 34 50 38 52 46 40 43 36 48 33 45 32 46 31 45 28 48 24 43 12 46 14 38 2 34 9 30 4 20 14 22 17 17 23 21 22 9 28 13Z" fill="currentColor"/><path d="M32 46V8M32 38 52 25M32 38 12 25M32 44 46 41M32 44 18 41" stroke="rgba(0,0,0,.32)" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M32 46 31 62" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol></defs></svg>
-  <div class="leaves" aria-hidden="true"><svg style="left:4%;color:#c8571f;--s:46px;--d:17s;--dl:0s"><use href="#leaf"/></svg><svg style="left:14%;color:#f0b24a;--s:34px;--d:21s;--dl:-6s"><use href="#leaf"/></svg><svg style="left:27%;color:#b3201c;--s:42px;--d:19s;--dl:-12s"><use href="#leaf"/></svg><svg style="left:41%;color:#e8873a;--s:30px;--d:23s;--dl:-3s"><use href="#leaf"/></svg><svg style="left:58%;color:#d6a742;--s:48px;--d:18s;--dl:-9s"><use href="#leaf"/></svg><svg style="left:70%;color:#c8571f;--s:38px;--d:22s;--dl:-15s"><use href="#leaf"/></svg><svg style="left:83%;color:#b3201c;--s:52px;--d:20s;--dl:-5s"><use href="#leaf"/></svg><svg style="left:93%;color:#f0b24a;--s:34px;--d:24s;--dl:-11s"><use href="#leaf"/></svg></div>
+<section id="newsletter" class="winter">
+  <div class="xmas-lights" aria-hidden="true"><i style="--c:#e5483b;--d:-0.00s"></i><i style="--c:#3fb56b;--d:-0.37s"></i><i style="--c:#f2c14e;--d:-0.74s"></i><i style="--c:#4aa3f0;--d:-1.11s"></i><i style="--c:#e5483b;--d:-1.48s"></i><i style="--c:#3fb56b;--d:-1.85s"></i><i style="--c:#f2c14e;--d:-2.22s"></i><i style="--c:#4aa3f0;--d:-0.19s"></i><i style="--c:#e5483b;--d:-0.56s"></i><i style="--c:#3fb56b;--d:-0.93s"></i><i style="--c:#f2c14e;--d:-1.30s"></i><i style="--c:#4aa3f0;--d:-1.67s"></i><i style="--c:#e5483b;--d:-2.04s"></i><i style="--c:#3fb56b;--d:-0.01s"></i><i style="--c:#f2c14e;--d:-0.38s"></i><i style="--c:#4aa3f0;--d:-0.75s"></i><i style="--c:#e5483b;--d:-1.12s"></i><i style="--c:#3fb56b;--d:-1.49s"></i></div>
+  <div class="snow" aria-hidden="true"><i style="left:47.5%;--s:6px;--o:0.61;--t:18.2s;--d:-9.9s;--y:96%"></i><i style="left:48.3%;--s:6px;--o:0.76;--t:22.3s;--d:-15.6s;--y:54%"></i><i style="left:65.8%;--s:3px;--o:0.84;--t:18.4s;--d:-8.8s;--y:22%"></i><i style="left:57.5%;--s:3px;--o:0.39;--t:22.2s;--d:-8.8s;--y:40%"></i><i style="left:83.6%;--s:3px;--o:0.81;--t:23.8s;--d:-17.2s;--y:23%"></i><i style="left:98.0%;--s:4px;--o:0.82;--t:15.4s;--d:-11.0s;--y:15%"></i><i style="left:31.6%;--s:5px;--o:0.63;--t:25.7s;--d:-23.0s;--y:54%"></i><i style="left:50.7%;--s:3px;--o:0.55;--t:19.0s;--d:-15.5s;--y:47%"></i><i style="left:38.7%;--s:3px;--o:0.67;--t:15.0s;--d:-5.0s;--y:76%"></i><i style="left:26.6%;--s:4px;--o:0.78;--t:18.6s;--d:-8.1s;--y:26%"></i><i style="left:33.9%;--s:4px;--o:0.61;--t:23.7s;--d:-13.0s;--y:5%"></i><i style="left:81.6%;--s:4px;--o:0.37;--t:14.3s;--d:-17.6s;--y:6%"></i><i style="left:21.0%;--s:5px;--o:0.40;--t:20.6s;--d:-4.6s;--y:67%"></i><i style="left:4.6%;--s:4px;--o:0.60;--t:21.2s;--d:-18.9s;--y:50%"></i><i style="left:37.1%;--s:4px;--o:0.49;--t:19.7s;--d:-24.9s;--y:47%"></i><i style="left:94.7%;--s:3px;--o:0.58;--t:20.6s;--d:-4.7s;--y:74%"></i><i style="left:22.5%;--s:5px;--o:0.35;--t:17.2s;--d:-20.0s;--y:34%"></i><i style="left:24.7%;--s:3px;--o:0.60;--t:17.0s;--d:-3.0s;--y:36%"></i><i style="left:54.6%;--s:3px;--o:0.36;--t:17.9s;--d:-20.5s;--y:80%"></i><i style="left:63.7%;--s:3px;--o:0.74;--t:20.0s;--d:-12.7s;--y:35%"></i><i style="left:68.1%;--s:4px;--o:0.80;--t:15.9s;--d:-7.6s;--y:84%"></i><i style="left:28.3%;--s:5px;--o:0.67;--t:19.3s;--d:-20.6s;--y:71%"></i><i style="left:52.1%;--s:3px;--o:0.69;--t:22.3s;--d:-3.4s;--y:85%"></i><i style="left:42.2%;--s:3px;--o:0.45;--t:19.7s;--d:-1.5s;--y:56%"></i><i style="left:71.4%;--s:4px;--o:0.73;--t:19.0s;--d:-15.3s;--y:87%"></i><i style="left:78.3%;--s:5px;--o:0.63;--t:25.8s;--d:-16.6s;--y:38%"></i><i style="left:16.8%;--s:6px;--o:0.71;--t:24.8s;--d:-20.7s;--y:86%"></i><i style="left:90.2%;--s:5px;--o:0.45;--t:25.1s;--d:-20.6s;--y:69%"></i><i style="left:19.5%;--s:4px;--o:0.82;--t:22.3s;--d:-14.1s;--y:60%"></i><i style="left:13.2%;--s:5px;--o:0.65;--t:22.1s;--d:-15.1s;--y:9%"></i><i style="left:35.9%;--s:3px;--o:0.69;--t:15.7s;--d:-2.4s;--y:31%"></i><i style="left:69.2%;--s:6px;--o:0.68;--t:25.2s;--d:-9.5s;--y:5%"></i><i style="left:48.8%;--s:4px;--o:0.59;--t:14.7s;--d:-15.4s;--y:45%"></i><i style="left:87.7%;--s:3px;--o:0.82;--t:14.1s;--d:-9.4s;--y:28%"></i><i style="left:20.7%;--s:4px;--o:0.50;--t:20.2s;--d:-3.8s;--y:87%"></i><i style="left:33.6%;--s:5px;--o:0.58;--t:21.3s;--d:-21.9s;--y:25%"></i><i style="left:46.0%;--s:3px;--o:0.77;--t:16.7s;--d:-14.0s;--y:74%"></i><i style="left:39.7%;--s:6px;--o:0.57;--t:14.6s;--d:-2.8s;--y:56%"></i><i style="left:31.6%;--s:6px;--o:0.36;--t:23.3s;--d:-23.3s;--y:61%"></i><i style="left:17.7%;--s:4px;--o:0.46;--t:20.5s;--d:-6.5s;--y:6%"></i><i style="left:79.8%;--s:4px;--o:0.55;--t:21.5s;--d:-7.4s;--y:78%"></i><i style="left:78.4%;--s:5px;--o:0.51;--t:15.5s;--d:-16.7s;--y:81%"></i></div>
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="eyebrow">Clan Newsletter · Fall Edition</div><h2>🍂 November 2026</h2></div>
-      <p>Earn clan points, climb the ranks, and get some PvM in with the RAD community.</p>
+      <div><div class="eyebrow">Clan Newsletter · Christmas Edition</div><h2>🎄 December 2026</h2></div>
+      <p>Earn clan points, climb the ranks, and finish the year strong with the RAD community.</p>
     </div>
     <div class="flyer">
-      <a href="flyers/november-2026.png" target="_blank" rel="noopener" title="Open full size">
+      <a href="flyers/december-2026.png" target="_blank" rel="noopener" title="Open full size">
         <picture>
-          <source srcset="flyers/november-2026.webp" type="image/webp">
-          <img src="flyers/november-2026.jpg" width="1080" height="2100" alt="Ride at Dawn November 2026 events flyer. Weekly raid nights: every Tuesday ToB/ToA, every Thursday CoX (normal and Challenge Mode), 8:00 PM EST, learners welcome. November events: Nov 1-30 Total XP Competition; Nov 4 Hueycoatl Power Hour on W472; Nov 8-15 Leviathan Boss of the Week; Nov 22-Dec 1 Agility Skill of the Week. Earn rank points, win a custom in-game clan role, raid any night through Looking for Group. Join the Discord at discord.gg/rideatdawn. Home World 472." loading="lazy">
+          <source srcset="flyers/december-2026.webp" type="image/webp">
+          <img src="flyers/december-2026.jpg" width="1080" height="2340" alt="Ride at Dawn December 2026 events flyer. Weekly raid nights: every Tuesday ToB/ToA, every Thursday CoX (normal and Challenge Mode), 8:00 PM EST, learners welcome. December events: Dec 1 to Jan 1 Total XP Competition; Dec 7-14 Zulrah Boss of the Week; Saturday Dec 19 Barrows Power Hour at 8:00 PM EST on W472; Dec 21-28 Fishing Skill of the Week. Earn rank points, win a custom in-game clan role, raid any night through Looking for Group. Join the Discord at discord.gg/rideatdawn. Merry Christmas from Ride at Dawn." loading="lazy">
         </picture>
       </a>
       <div class="flyer-actions">
-        <a class="btn btn-ghost" href="flyers/november-2026.png" target="_blank" rel="noopener">🔍 Full size</a>
-        <a class="btn btn-ghost" href="flyers/november-2026.png" download="RAD-November-2026-Events.png">⬇ Download flyer</a>
+        <a class="btn btn-ghost" href="flyers/december-2026.png" target="_blank" rel="noopener">🔍 Full size</a>
+        <a class="btn btn-ghost" href="flyers/december-2026.png" download="RAD-December-2026-Events.png">⬇ Download flyer</a>
       </div>
     </div>
     <details class="nl-text">
       <summary>📖 Read as text</summary>
     <div class="nl">
-      <p class="nl-intro">November is packed with chances to earn clan points, climb the ranks, and enjoy some PvM with the RAD community! Whether you're grinding XP, chasing boss KC, or learning raids, there's something for everyone.</p>
-      <div class="nl-ev" data-start="2026-11-01" data-end="2026-11-30">
-        <div class="nl-date">Nov 1–30<small>All month</small></div>
-        <div><h3>📈 Total XP Competition</h3><p>Think you can outgrind the clan? Compete for the most total XP gained throughout November!</p></div>
+      <p class="nl-intro">December is here! Close out 2026 with a month-long XP race, a Zulrah Boss of the Week, a Barrows Power Hour and a Fishing Skill of the Week. Every event earns clan points toward your next rank.</p>
+      <div class="nl-ev" data-start="2026-12-01" data-end="2026-12-31">
+        <div class="nl-date">Dec 1 – Jan 1<small>All month</small></div>
+        <div><h3>📈 Total XP Competition</h3><p>Finish the year strong! Most total XP gained by New Year's takes the win.</p><div class="nl-meta"><span>⏰ Dec 1, 1 AM ET → Jan 1, 2 AM ET</span></div></div>
         <span class="st"></span>
       </div>
-      <div class="nl-ev" data-start="2026-11-04" data-end="2026-11-04">
-        <div class="nl-date">Nov 4<small>Wednesday</small></div>
-        <div><h3>🐉 Hueycoatl Power Hour</h3><p>Join us for group PvM, boss KC, and a chance at some uniques! Learners welcome.</p><div class="nl-meta"><span>⏰ 8:00 PM ET</span><span>🌎 World 472</span><span>🎓 Learners welcome</span></div></div>
+      <div class="nl-ev" data-start="2026-12-07" data-end="2026-12-13">
+        <div class="nl-date">Dec 7–14<small>Boss of the Week</small></div>
+        <div><h3>🐍 Zulrah BOTW</h3><p>Take on Zulrah and compete for the highest KC during our Boss of the Week competition!</p><div class="nl-meta"><span>⏰ Starts Dec 7, 3 AM ET</span></div></div>
         <span class="st"></span>
       </div>
-      <div class="nl-ev" data-start="2026-11-08" data-end="2026-11-15">
-        <div class="nl-date">Nov 8–15<small>Boss of the Week</small></div>
-        <div><h3>⚔️ Leviathan BOTW</h3><p>Take on the Leviathan and compete for the highest KC during our Boss of the Week competition!</p></div>
+      <div class="nl-ev" data-start="2026-12-19" data-end="2026-12-19">
+        <div class="nl-date">Dec 19<small>Saturday</small></div>
+        <div><h3>⚰️ Barrows Power Hour</h3><p>Clan Barrows runs on W472. Grab a spade and chase that set!</p><div class="nl-meta"><span>⏰ 8:00 PM ET</span><span>🌎 World 472</span><span>🎓 Learners welcome</span></div></div>
         <span class="st"></span>
       </div>
-      <div class="nl-ev" data-start="2026-11-22" data-end="2026-12-01">
-        <div class="nl-date">Nov 22 – Dec 1<small>Skill of the Week</small></div>
-        <div><h3>🏃 Agility SOTW</h3><p>Time to get moving! Compete for the most Agility XP during our Skill of the Week competition!</p><div class="nl-meta"><span>🥇 10 / 🥈 7 / 🥉 5 rank points</span><span>👑 Custom in-game clan role for 1st</span><span>✅ 5 points for everyone who trains</span></div></div>
+      <div class="nl-ev" data-start="2026-12-21" data-end="2026-12-27">
+        <div class="nl-date">Dec 21–28<small>Skill of the Week</small></div>
+        <div><h3>🎣 Fishing SOTW</h3><p>Cast your lines! Most Fishing XP gained takes the week.</p><div class="nl-meta"><span>⏰ Starts Dec 21, 3 AM ET</span></div></div>
         <span class="st"></span>
       </div>
     </div>
@@ -540,10 +576,10 @@ footer .m{font-family:Cinzel,serif;color:var(--gold);font-size:1rem}
     </div>
 
     <div class="nl-close">
-      <h3>🍁 Let's Make November Count! 🍁</h3>
-      <p>Our goal isn't just to chase XP, KC, or drops. It's to build an active community where players of all experience levels can find a team, learn something new, and enjoy the game together.</p>
+      <h3>🎄 Merry Christmas from Ride at Dawn! 🎄</h3>
+      <p>Thank you for making RAD a place where players of every experience level can find a team, learn something new, and enjoy the game together.</p>
       <div class="cta">Show up. Get involved. Earn points. Have fun.</div>
-      <div style="margin-top:6px;color:var(--gold)">⚔️ Ride at Dawn! 🌅</div>
+      <div style="margin-top:6px;color:var(--gold)">Ride Together. Rise Together. 🌅</div>
     </div>
     </details>
   </div>
@@ -646,29 +682,24 @@ footer .m{font-family:Cinzel,serif;color:var(--gold);font-size:1rem}
       <div class="card news">
         <h3>Clan News</h3>
         <div style="margin-top:12px">
+          <div class="date">Dec 1, 2026</div>
+          <p style="color:#fff;font-weight:700;margin:2px 0 4px">🎄 The December newsletter is out</p>
+          <p>The Total XP Competition is live all month, plus Zulrah BOTW (Dec 7–14), a Barrows Power Hour (Sat, Dec 19) and Fishing SOTW (Dec 21–28). <a href="#newsletter">Read the newsletter →</a></p>
+        </div>
+        <div style="margin-top:18px">
           <div class="date">Nov 26, 2026</div>
           <p style="color:#fff;font-weight:700;margin:2px 0 4px">🦃 Happy Thanksgiving, Riders!</p>
           <p>Thank you for building a 120+ member community. We're grateful for every one of you. No One Rides Alone.</p>
         </div>
         <div style="margin-top:18px">
           <div class="date">Nov 22, 2026</div>
-          <p style="color:#fff;font-weight:700;margin:2px 0 4px">🏃 Agility SOTW is live</p>
-          <p>Most Agility XP gained by Dec 1 takes the week. Top 3 earn <b style="color:var(--gold2)">10 / 7 / 5</b> rank points, 1st place gets a custom in-game clan role, and everyone who trains earns 5 participation points. Live standings are in the Skill of the Week card.</p>
+          <p style="color:#fff;font-weight:700;margin:2px 0 4px">🏃 Agility SOTW has wrapped</p>
+          <p>Most Agility XP gained by Dec 1 took the week. Top 3 earn <b style="color:var(--gold2)">10 / 7 / 5</b> rank points, 1st place gets a custom in-game clan role, and everyone who trains earns 5 participation points. <a href="https://wiseoldman.net/groups/16463/competitions" target="_blank" rel="noopener">See the final standings ↗</a></p>
         </div>
         <div style="margin-top:18px">
           <div class="date">Nov 16, 2026</div>
           <p style="color:#fff;font-weight:700;margin:2px 0 4px">👑 Leviathan BOTW results</p>
           <p><b style="color:var(--gold2)">Dawn Thunder</b> takes the crown with 175 KC, followed by CT (32) and cozy gamer (1). GG to everyone who took part!</p>
-        </div>
-        <div style="margin-top:18px">
-          <div class="date">November 2026</div>
-          <p style="color:#fff;font-weight:700;margin:2px 0 4px">The November newsletter is out</p>
-          <p>Total XP competition, Leviathan BOTW, Agility SOTW and more. <a href="#newsletter">Read the newsletter →</a></p>
-        </div>
-        <div style="margin-top:18px">
-          <div class="date">October 2026</div>
-          <p style="color:#fff;font-weight:700;margin:2px 0 4px">Billionaire Bingo</p>
-          <p>A full month of three-player team boards celebrating Dawn Thunder reaching <b style="color:var(--gold2)">1 billion total XP</b>. GG to every team that rode out.</p>
         </div>
         <div style="margin-top:18px">
           <div class="date">Every Week</div>
@@ -1017,7 +1048,8 @@ const get = u => fetch(u).then(r=>{ if(!r.ok) throw new Error(r.status); return 
     const live=comps.filter(c=>t(c.startsAt)<=now && t(c.endsAt)>now).sort((a,b)=>t(b.startsAt)-t(a.startsAt))[0];
     const done=comps.filter(c=>t(c.endsAt)<=now).sort((a,b)=>t(b.endsAt)-t(a.endsAt))[0];
     const next=comps.filter(c=>t(c.startsAt)>now).sort((a,b)=>t(a.startsAt)-t(b.startsAt))[0];
-    const pick=live||next||done;
+    const fresh=done && now-t(done.endsAt)<3*864e5;   // show final results for 3 days before switching to what's next
+    const pick=live||(fresh?done:null)||next||done;
     if (!pick){ $('wk-type').textContent='Boss / Skill of the Week'; $('botw-boss').textContent='Coming soon'; $('botw-who').textContent='Next competition soon'; $('botw-sub').textContent='Watch #announcements in Discord'; $('botw-rows').innerHTML='<tr><td colspan="3" class="empty">No competition running right now.</td></tr>'; return; }
     const isSkill=/skill of the week|\bsotw\b/i.test(pick.title)||SKILLS.includes(pick.metric);
     const name=pick.title.replace(/\b(boss|skill) of the week\b|\b[bs]otw\b/ig,'').replace(/^[\s\-–:|]+|[\s\-–:|]+$/g,'').trim()
